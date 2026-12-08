@@ -1,4 +1,4 @@
-# Strategic Discovery Map (Module 1)
+# Strategic Discovery Map (Module 1) 
 
 > **Module 1 · Lab 1.** Repo file `01-product-thinking/strategic-map.md`, part of your submission.
 > Do the lab in the **Module 1 · Lab 1 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
